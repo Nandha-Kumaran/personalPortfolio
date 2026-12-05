@@ -1,0 +1,38 @@
+# Nandha Kumar
+
+> Senior Software Engineer in India with about 4 years (as of December 2026) in software test automation, quality engineering and automation framework development. Builds Playwright, Selenium and Appium frameworks for web and mobile (Android and iOS), and AI-driven automation such as a Tosca-to-Playwright conversion agent and AI-assisted self-healing for Playwright.
+
+Only the facts below are confirmed. If something is not listed here, do not assume it.
+
+## Experience
+- Senior Software Engineer, Wipro (Banking & Financial Services). Designs, develops and maintains automation frameworks for web and mobile applications; Playwright automation in TypeScript; Java-based mobile automation with Appium across Android and iOS; Page Object Model and reusable components; CI/CD integration; cloud-based device execution; leads automation activities and supports team members.
+
+## Achievements
+- Helped cut regression execution from about 15 days to 8 days (about 47% less time) by improving parallel test execution and optimising test case and property configurations.
+- Developed an AI-powered agent that helps convert existing Tosca automation into Playwright scripts, reducing manual migration effort.
+- Implemented AI-assisted locator recovery (self-healing) for Playwright, reducing reliance on manually maintaining brittle selectors.
+- Built and maintains a cross-platform mobile automation framework for Android and iOS banking applications, with JSON-based device configuration and cloud device execution.
+- Leads automation activities, coordinates technical tasks and mentors team members in automation development.
+
+## Key projects
+- AI-powered Tosca-to-Playwright conversion agent (AI agents, Playwright, TypeScript): helps migrate existing Tosca automation artifacts into Playwright scripts, reducing manual migration effort.
+- AI-powered Playwright self-healing automation (Playwright, TypeScript, AI): AI-assisted locator recovery that reduces reliance on manually maintaining brittle selectors.
+- Cross-platform mobile automation framework (Java, Appium, TestNG, Cucumber, SeeTest): for Android and iOS banking applications, with JSON-based device configuration and cloud device execution.
+- Regression execution optimisation (Selenium, Java, Digital.ai): improved parallel execution and configurations, helping reduce regression execution from about 15 days to 8 days.
+
+## Skills
+- Languages: Java, TypeScript, SQL
+- Frameworks: Playwright, Selenium WebDriver, Appium, TestNG, JUnit, Cucumber
+- Automation engineering: Page Object Model, BDD, data-driven testing, framework development, parallel execution, cross-platform automation, reusable components
+- AI and intelligent automation: AI agent development, AI-assisted test automation, Tosca-to-Playwright conversion, self-healing automation, AI-powered automation workflows
+- Mobile: Android and iOS automation, Digital.ai / SeeTest, cloud device execution
+- Tools: Git, Bitbucket, Jira, CI/CD pipelines
+
+## Education
+- Bachelor of Technology, Information Technology, Anna University, 2022
+
+## Career interests
+Senior Automation Engineer, Lead Automation Engineer, SDET, AI Automation Engineer, quality engineering, AI-driven software engineering. Locations: Bengaluru, Chennai, Hyderabad (India).
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/nandhasurya/

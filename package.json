@@ -1,0 +1,15 @@
+{
+  "name": "nandha-kumar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio of Nandha Kumar. Static site, no build step.",
+  "author": "Nandha Kumar",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node tests/serve.js",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

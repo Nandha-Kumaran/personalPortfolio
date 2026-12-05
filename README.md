@@ -2,7 +2,7 @@
 
 Personal portfolio of **Nandha Kumar**, Senior Software Engineer in automation and AI-driven quality engineering, aimed at hiring teams.
 
-It's a static site (plain HTML, CSS and JavaScript) with no build step, tested with Playwright on every push and deployed to GitHub Pages from `main`.
+It's a static site (plain HTML, CSS and JavaScript) with no build step, tested with Playwright on every push and hosted on Cloudflare Pages at https://nandhakumar.pages.dev, which deploys from `main`.
 
 ## How the content works
 
@@ -21,7 +21,7 @@ Every fact on the page comes from one file: [`data/profile.js`](data/profile.js)
 ## Before going public
 
 1. Fill in `links.email`, `links.resume` and `career.start` in `data/profile.js`.
-2. Put your CV at `assets/Nandha-Kumar-CV.pdf` and set `links.resume` to that path. The deploy step copies everything in `assets/`.
+2. Put your CV at `assets/Nandha-Kumar-CV.pdf` and set `links.resume` to that path. Cloudflare publishes everything in the repository, so the file goes live with the next push to `main`.
 3. Update `llms.txt` with the same facts.
 4. Run the release gate, which fails until the email, CV and start month are in place:
 
@@ -39,9 +39,19 @@ npx playwright test  # desktop + Pixel 7
 
 ## Deploy
 
-1. Push to `main` on GitHub.
-2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. The workflow in `.github/workflows/site.yml` runs the tests, then publishes the site to `https://<user>.github.io/personalPortfolio/`.
+The site is a Cloudflare Pages project connected to this repository, with these build settings (**Settings → Build → Build configuration**):
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | leave empty |
+| Build output directory | `/` |
+| Root directory | leave empty |
+
+- Every push to `main` goes live at https://nandhakumar.pages.dev.
+- Every other branch gets its own preview at `https://<branch>.nandhakumar.pages.dev`, lowercased with `/` and other symbols turned into `-` (for example `claude-portfolio-v1.nandhakumar.pages.dev`).
+- The workflow in `.github/workflows/tests.yml` runs the Playwright tests on pushes to `main` and on pull requests. It doesn't deploy anything.
 
 ## Layout
 

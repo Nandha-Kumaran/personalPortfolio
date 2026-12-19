@@ -39,6 +39,33 @@ test.describe("portfolio", () => {
     await expect(linkedin).toHaveAttribute("href", "https://www.linkedin.com/in/nandhasurya/");
   });
 
+  test("links to GitHub next to LinkedIn, in the hero and the contact block", async ({ page }) => {
+    for (const where of [".hero", ".contact"]) {
+      const github = page.locator(`${where} [data-link="github"]`);
+      await expect(github).toHaveAttribute("href", "https://github.com/Nandha-Kumaran");
+      // Placed right after the LinkedIn link.
+      expect(await github.evaluate((el) => el.previousElementSibling.getAttribute("data-link"))).toBe("linkedin");
+    }
+  });
+
+  test("experience is counted from January 2023 at Wipro", async ({ page }) => {
+    await page.clock.setFixedTime(new Date(2026, 11, 19));
+    await page.goto("/");
+    await expect(page.locator("#glance")).toContainText("3 years 11 months");
+    await page.clock.setFixedTime(new Date(2027, 0, 2));
+    await page.reload();
+    await expect(page.locator("#glance")).toContainText("4 years");
+    await expect(page.locator("#glance")).not.toContainText("month");
+  });
+
+  test("without JavaScript the experience still reads correctly", async ({ browser }) => {
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const noJs = await context.newPage();
+    await noJs.goto("http://localhost:4173/");
+    await expect(noJs.locator("#glance")).toContainText("Since January 2023");
+    await context.close();
+  });
+
   test("renders every fact group from the master profile", async ({ page }) => {
     const p = await page.evaluate(() => ({
       projects: window.PROFILE.projects.map((x) => x.id),

@@ -21,8 +21,8 @@ window.PROFILE = {
   person: {
     name: "Nandha Kumar",
     career: {
-      start: "", // TODO: month your first automation job started, e.g. "2022-08"
-      fallback: "About 4 years", // shown until `start` is set (from the resume)
+      start: "2023-01", // first automation job: Wipro, January 2023
+      fallback: "Since January 2023", // shown if `start` is missing or can't be read
     },
     headline: "Senior Software Engineer",
     company: "Wipro",
@@ -38,7 +38,7 @@ window.PROFILE = {
     ],
     links: {
       linkedin: "https://www.linkedin.com/in/nandhasurya/",
-      github: null, // hidden: not on the resume
+      github: "https://github.com/Nandha-Kumaran",
       email: "", // TODO: email for recruiters
       resume: "", // TODO: put the CV PDF in assets/ and set e.g. "assets/Nandha-Kumar-CV.pdf"
     },

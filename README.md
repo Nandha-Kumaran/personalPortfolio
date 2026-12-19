@@ -10,7 +10,7 @@ Every fact on the page comes from one file: [`data/profile.js`](data/profile.js)
 
 - Every fact comes from the resume. The page shows the short versions (`brief`, `summary`); the full resume detail is kept alongside for a future career assistant.
 - Links: a URL shows the button, `""` hides it until it's filled in, `null` hides it for good.
-- Experience is counted automatically from `person.career.start` (`"YYYY-MM"`), so the years and months on the page stay current without edits. Until it's set, the page shows the resume's "About 4 years".
+- Experience is counted automatically from `person.career.start` (`"YYYY-MM"`), so the years and months on the page stay current without edits. It's set to `"2023-01"` (Wipro, January 2023). Without JavaScript, or if the value can't be read, the page shows "Since January 2023".
 - `achievements` are the resume's results, worded as outcomes. The first one is featured with a before → after figure; the page works out the percentage from the two numbers.
 - `awards` and `certifications` start empty and stay hidden. Add entries as `{ title, by, year }` and they appear under the achievements.
 - A test fails if any word on a private list appears on the page, in a link or in `llms.txt`. The list is stored as SHA-256 hashes in `tests/portfolio.spec.js`, so it stays private.
@@ -20,7 +20,7 @@ Every fact on the page comes from one file: [`data/profile.js`](data/profile.js)
 
 ## Before going public
 
-1. Fill in `links.email`, `links.resume` and `career.start` in `data/profile.js`.
+1. Fill in `links.email` and `links.resume` in `data/profile.js`.
 2. Put your CV at `assets/Nandha-Kumar-CV.pdf` and set `links.resume` to that path. Cloudflare publishes everything in the repository, so the file goes live with the next push to `main`.
 3. Update `llms.txt` with the same facts.
 4. Run the release gate, which fails until the email, CV and start month are in place:

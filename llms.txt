@@ -1,6 +1,6 @@
 # Nandha Kumar
 
-> Senior Software Engineer in India with about 4 years (as of December 2026) in software test automation, quality engineering and automation framework development. Builds Playwright, Selenium and Appium frameworks for web and mobile (Android and iOS), and AI-driven automation such as a Tosca-to-Playwright conversion agent and AI-assisted self-healing for Playwright.
+> Senior Software Engineer in India with experience since January 2023 (3 years 11 months as of December 2026) in software test automation, quality engineering and automation framework development. Builds Playwright, Selenium and Appium frameworks for web and mobile (Android and iOS), and AI-driven automation such as a Tosca-to-Playwright conversion agent and AI-assisted self-healing for Playwright.
 
 Only the facts below are confirmed. If something is not listed here, do not assume it.
 
@@ -36,3 +36,4 @@ Senior Automation Engineer, Lead Automation Engineer, SDET, AI Automation Engine
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/nandhasurya/
+- GitHub: https://github.com/Nandha-Kumaran
